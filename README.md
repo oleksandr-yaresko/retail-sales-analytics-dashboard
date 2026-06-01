@@ -31,11 +31,11 @@ The workflow includes:
 
 ### Executive Dashboard
 
-![Dashboard Overview](screenshots/dashboard_overview.png)
+![Dashboard Overview](screenshots/Dashboard_Overview.png)
 
 ### Product Performance Analysis
 
-![Product Performance](screenshots/product_performance_analysis.png)
+![Product Performance](screenshots/Product_Performance_Analysis.png)
 
 ## Business Insights
 
